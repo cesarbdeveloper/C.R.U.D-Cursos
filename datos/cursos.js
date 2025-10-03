@@ -89,13 +89,44 @@ let infoCursos = {
 };
 
 
-    
-
-
-
-
-
     // Idiomas ----
+    idiomas: [
+   {
+   id: 1,
+   titulo: 'Aprende verbo to be',
+   idioma: 'ingles',
+   vistas: 12445,
+   nivel: 'basico'
+   },
+  {
+   id: 2,
+   titulo: 'Aprende Oraciones',
+   idioma: 'ingles',
+   vistas: 13574,
+   nivel: 'intermedio'
+  },
+  {
+   id: 3,
+   titulo: 'Aprende Gramatica',
+   idioma: 'ingles',
+   vistas: 14685,
+   nivel: 'avanzado'
+  },
+  {
+   id: 4,
+   titulo: 'Aprende Italiano',
+   idioma: 'italiano',
+   vistas: 16788,
+   nivel: 'basico'
+  },
+  {
+   id: 5,
+   titulo: 'Aprende Portugues',
+   idioma: 'portugues',
+   vistas: 16356,
+   nivel: 'basico'
+  },
+    ];
 
 
 
